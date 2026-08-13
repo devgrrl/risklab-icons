@@ -6,7 +6,7 @@
 - Validation: `npm run release:check`
 - Tarball consumer test: `npm run pack:check`
 - Release workflow: `.github/workflows/release.yml`
-- License: Apache-2.0 with `NOTICE`
+- License: Proprietary (see LICENSE and NOTICE)
 - ESM: package root and `/element`
 - CommonJS: not advertised
 - Browser support: modern browsers with SVG; the string renderer is server-safe
