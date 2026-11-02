@@ -33,7 +33,8 @@ try {
   `, 'utf8');
   run('node', ['verify.mjs'], workspace);
   const manifest = JSON.parse(await readFile(join(workspace, 'node_modules', '@risklab', 'icons', 'package.json'), 'utf8'));
-  if (manifest.version !== '1.0.0') throw new Error(`Expected package version 1.0.0, received ${manifest.version}`);
+  const sourceManifest = JSON.parse(await readFile(join(root, 'package.json'), 'utf8'));
+  if (manifest.version !== sourceManifest.version) throw new Error(`Expected package version ${sourceManifest.version}, received ${manifest.version}`);
   console.log(`Consumer install and ESM execution passed: ${filename}`);
 } finally {
   await rm(workspace, { recursive: true, force: true });
