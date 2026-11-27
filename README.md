@@ -4,7 +4,7 @@ An original, framework-neutral SVG icon system for professional interfaces. Ever
 
 ![RiskLab Icons catalog showing 525 SVG icons with search and category filtering](docs/screenshots/catalog.png)
 
-Live catalog: [rpwalsh.github.io/?view=all](https://rpwalsh.github.io/?view=all)
+Live catalog: [devgrrl.github.io/rpwalsh.github.io/?view=all](https://devgrrl.github.io/rpwalsh.github.io/?view=all)
 
 ```ts
 import { icon, searchIcons } from '@risklab/icons';
